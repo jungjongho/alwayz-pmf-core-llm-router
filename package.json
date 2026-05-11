@@ -1,12 +1,28 @@
 {
-  "name": "llm-router",
+  "name": "pmf-core-llm-router",
   "version": "0.1.0",
-  "description": "API 키 10,000개 랜덤 로테이션 + rate limit 자동 재시도",
-  "main": "src/index.js",
+  "description": "Least-Connections 알고리즘으로 API 키 로테이션 + rate limit 자동 재시도",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "tsup",
+    "clean": "rm -rf dist"
+  },
   "dependencies": {
     "openai": "^4.0.0"
   },
-  "peerDependencies": {
-    "dotenv": ">=16.0.0"
+  "devDependencies": {
+    "typescript": "~5.3.0",
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0"
   }
 }

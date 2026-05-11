@@ -6,9 +6,7 @@ API 키 여러 개를 **Least-Connections** 알고리즘으로 분배하는 LLM 
 ## 설치
 
 ```bash
-npm install pmf-core-llm-router
-# 또는
-npm install git+https://github.com/your-org/llm-router-node.git
+npm install git+https://github.com/jungjongho/alwayz-pmf-core-llm-router.git
 ```
 
 ## .env 파일 설정
