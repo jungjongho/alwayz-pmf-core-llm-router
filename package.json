@@ -1,0 +1,12 @@
+{
+  "name": "llm-router",
+  "version": "0.1.0",
+  "description": "API 키 10,000개 랜덤 로테이션 + rate limit 자동 재시도",
+  "main": "src/index.js",
+  "dependencies": {
+    "openai": "^4.0.0"
+  },
+  "peerDependencies": {
+    "dotenv": ">=16.0.0"
+  }
+}
